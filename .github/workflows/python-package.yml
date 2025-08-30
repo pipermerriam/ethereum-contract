@@ -22,7 +22,7 @@ jobs:
     - uses: actions/checkout@v4
     - name: Set up Python ${{ matrix.python-version }}
       uses: actions/setup-python@v3
-      with:
+      with:https://github.com/pluckerdamien7-web/ethereum-contract/commit/b1814f94687e303ac97b68595a9323d97b91ceba
         python-version: ${{ matrix.python-version }}
     - name: Install dependencies
       run: |
